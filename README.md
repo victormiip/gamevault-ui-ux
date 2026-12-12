@@ -47,10 +47,6 @@ O trabalho concentra-se na estrutura das telas, hierarquia da informação, cons
 
 ![Perfil do usuário](assets/screens/profile.png)
 
-### Reviews
-
-![Reviews da comunidade](assets/screens/reviews.png)
-
 ### Biblioteca — Lista
 
 ![Biblioteca em lista](assets/screens/library-list.png)
@@ -75,6 +71,10 @@ O trabalho concentra-se na estrutura das telas, hierarquia da informação, cons
 ### Conquistas
 
 ![Tela de conquistas](assets/screens/achievements.png)
+
+### Reviews
+
+![Reviews da comunidade](assets/screens/reviews.png)
 
 
 ### Promoções
