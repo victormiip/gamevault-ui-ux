@@ -43,17 +43,9 @@ O trabalho concentra-se na estrutura das telas, hierarquia da informação, cons
 
 ![Tela inicial do GameVault](assets/screens/home.png)
 
-### Detalhes do jogo — Sobre
+### Perfil
 
-![Detalhes do jogo](assets/screens/game-details-about.png)
-
-### Detalhes do jogo — Informações gerais
-
-![Informações gerais e equipe de produção](assets/screens/game-details-info.png)
-
-### Conquistas
-
-![Tela de conquistas](assets/screens/achievements.png)
+![Perfil do usuário](assets/screens/profile.png)
 
 ### Reviews
 
@@ -71,13 +63,25 @@ O trabalho concentra-se na estrutura das telas, hierarquia da informação, cons
 
 ![Listas pessoais](assets/screens/lists.png)
 
+
+### Detalhes do jogo — Sobre
+
+![Detalhes do jogo](assets/screens/game-details-about.png)
+
+### Detalhes do jogo — Informações gerais
+
+![Informações gerais e equipe de produção](assets/screens/game-details-info.png)
+
+### Conquistas
+
+![Tela de conquistas](assets/screens/achievements.png)
+
+
 ### Promoções
 
 ![Tela de promoções](assets/screens/promotions.png)
 
-### Perfil
 
-![Perfil do usuário](assets/screens/profile.png)
 
 ### Exemplo de página de jogo — Phantom Blade Zero
 
