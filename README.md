@@ -114,8 +114,8 @@ O projeto foi organizado em etapas de design:
 ## Acesso ao projeto
 
 - **Arquivo de design:** [ver documentação em PDF](docs/gamevault-design.pdf)
-- **Projeto no Figma:** *adicione aqui o link de visualização do Figma.*
-- **Protótipo interativo:** *adicione aqui o link de apresentação do protótipo quando as interações estiverem configuradas.*
+- **Projeto no Figma:** *https://www.figma.com/design/v3DjF8TCA6SrlcM4oLlq1h/app-game-wireframe?node-id=85-1424&t=nqpUW85xwneLkGtS-1.*
+- **Protótipo interativo:** *https://www.figma.com/proto/v3DjF8TCA6SrlcM4oLlq1h/app-game-wireframe?node-id=85-1424&t=nqpUW85xwneLkGtS-1.*
 
 ## Status
 
